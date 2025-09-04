@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simhastha Smart Admin Map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+  <!-- Leaflet Routing Machine CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" />
+
+  <link rel="stylesheet" href="style.css">
+  <!-- <style>
+    /* Ensure map takes full screen height */
+    #map {
+      height: 90vh;
+      width: 100%;
+    }
+    /* Menu styling */
+    #menu {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+.blinking-icon .blink {
+  width: 20px;
+  height: 20px;
+  background-color: red;
+  border-radius: 50%;
+  animation: blink 1s infinite;
+  opacity: 0.9;
+  box-shadow: 0 0 15px red;
+}
+
+@keyframes blink {
+  0% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(1.5); }
+  100% { opacity: 1; transform: scale(1); }
+}
+  </style> -->
+</head>
+<body>
+  <h2>Simhastha Smart Admin Map</h2>
+  
+  <!-- Menu for selecting facility type -->
+  <div id="menu">
+    <label for="category">Find nearest:</label>
+    <select id="category">
+      <option value="">-- Select --</option>
+      <option value="temple">Temple</option>
+      <option value="shop">Shop</option>
+      <option value="toilet">Toilet</option>
+      <option value="hotel">Hotel</option>
+      <option value="police">Police Station</option>
+      <option value="medical_unit">Medical Unit</option>
+      <option value="drinking">Drinking Facility</option>
+      <option value="parking">Parking Area</option>
+    </select>
+    <button onclick="findNearest()">Go</button>
+
+  </div>
+
+  <div id="map"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- Leaflet Routing Machine JS -->
+  <script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+
+  <!-- Your main logic -->
+  <script src="main.js"></script>
+</body>
+</html>

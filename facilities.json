@@ -1,0 +1,177 @@
+[
+  {
+    "_id": "1",
+    "name": "Mahakaleshwar Temple",
+    "type": "temple",
+    "location": { "type": "Point", "coordinates": [75.7885, 23.1765] }
+  },
+  {
+    "_id": "2",
+    "name": "Ram Ghat",
+    "type": "ghat",
+    "location": { "type": "Point", "coordinates": [75.7849, 23.1823] }
+  },
+  {
+    "_id": "3",
+    "name": "Kal Bhairav Temple",
+    "type": "temple",
+    "location": { "type": "Point", "coordinates": [75.7682, 23.2034] }
+  },
+  {
+    "_id": "4",
+    "name": "Ujjain Junction Railway Station",
+    "type": "station",
+    "location": { "type": "Point", "coordinates": [75.7926, 23.1821] }
+  },
+  {
+    "_id": "5",
+    "name": "Hotel Anjushree",
+    "type": "hotel",
+    "location": { "type": "Point", "coordinates": [75.8120, 23.1715] }
+  },
+  {
+    "_id": "6",
+    "name": "Sandipani Ashram",
+    "type": "ashram",
+    "location": { "type": "Point", "coordinates": [75.8128, 23.1875] }
+  },
+  {
+    "_id": "7",
+    "name": "Jantar Mantar (Vedh Shala)",
+    "type": "monument",
+    "location": { "type": "Point", "coordinates": [75.7794, 23.1791] }
+  },
+  {
+    "_id": "8",
+    "name": "Gopal Mandir",
+    "type": "temple",
+    "location": { "type": "Point", "coordinates": [75.7853, 23.1836] }
+  },
+  {
+    "_id": "9",
+    "name": "Shipra River View Point",
+    "type": "viewpoint",
+    "location": { "type": "Point", "coordinates": [75.7758, 23.1850] }
+  },
+  {
+    "_id": "10",
+    "name": "Ujjain Bus Stand",
+    "type": "station",
+    "location": { "type": "Point", "coordinates": [75.7891, 23.1860] }
+  },
+
+  {
+    "_id": "11",
+    "name": "Laddu Bhandar",
+    "type": "shop",
+    "location": { "type": "Point", "coordinates": [75.7875, 23.1780] }
+  },
+  {
+    "_id": "12",
+    "name": "Prasad Stall - Ram Ghat",
+    "type": "shop",
+    "location": { "type": "Point", "coordinates": [75.7855, 23.1810] }
+  },
+  {
+    "_id": "13",
+    "name": "Sandalwood Stick & Incense Store",
+    "type": "shop",
+    "location": { "type": "Point", "coordinates": [75.7895, 23.1770] }
+  },
+  {
+    "_id": "14",
+    "name": "Rudraksha Mala Shop",
+    "type": "shop",
+    "location": { "type": "Point", "coordinates": [75.7905, 23.1795] }
+  },
+  {
+    "_id": "15",
+    "name": "Medical Tent - Ram Ghat",
+    "type": "medical_unit",
+    "location": { "type": "Point", "coordinates": [75.7835, 23.1820] }
+  },
+  {
+    "_id": "16",
+    "name": "Toilet Facility - Near Temple",
+    "type": "toilet",
+    "location": { "type": "Point", "coordinates": [75.7870, 23.1768] }
+  },
+  {
+    "_id": "17",
+    "name": "Drinking Water Station - Jantar Mantar",
+    "type": "drinking",
+    "location": { "type": "Point", "coordinates": [75.7800, 23.1790] }
+  },
+  {
+    "_id": "18",
+    "name": "Parking Lot - Near Bus Stand",
+    "type": "parking",
+    "location": { "type": "Point", "coordinates": [75.7900, 23.1850] }
+  },
+
+  {
+    "_id": "c1",
+    "name": "Mahakaleshwar Temple Main Gate",
+    "type": "crowd",
+    "location": { "type": "Point", "coordinates": [75.7852, 23.1765] }
+  },
+  {
+    "_id": "c2",
+    "name": "Ram Ghat (Shipra River)",
+    "type": "crowd",
+    "location": { "type": "Point", "coordinates": [75.7800, 23.1820] }
+  },
+  {
+    "_id": "c3",
+    "name": "Harsiddhi Temple Crossing",
+    "type": "crowd",
+    "location": { "type": "Point", "coordinates": [75.7845, 23.1802] }
+  },
+
+  {
+    "_id": "c4",
+    "name": "Bada Ganesh Temple Approach Road",
+    "type": "crowd",
+    "location": { "type": "Point", "coordinates": [75.7872, 23.1748] }
+  },
+  {
+    "_id": "c5",
+    "name": "Ram Ghat Steps (Evening Aarti)",
+    "type": "crowd",
+    "location": { "type": "Point", "coordinates": [75.7838, 23.1815] }
+  },
+  {
+    "_id": "c6",
+    "name": "Kshipra River Bridge Entry",
+    "type": "crowd",
+    "location": { "type": "Point", "coordinates": [75.7792, 23.1830] }
+  },
+  {
+    "_id": "c7",
+    "name": "Temple Bazaar (Prasad Shops)",
+    "type": "crowd",
+    "location": { "type": "Point", "coordinates": [75.7860, 23.1772] }
+  },
+
+  
+  {
+    "_id": "dummy1",
+    "name": "Crowd near Mahakaleshwar Temple",
+    "type": "crowd",
+    "location": {
+      "type": "Point",
+      "coordinates": [75.7865, 23.1765]  
+    }
+  },
+  {
+    "_id": "dummy2",
+    "name": "Crowd near Ram Ghat",
+    "type": "crowd",
+    "location": {
+      "type": "Point",
+      "coordinates": [75.7832, 23.1792]  
+    }
+  }
+
+
+]
